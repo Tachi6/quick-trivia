@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+:root {
+  --background-color: #f25912;
+  --secondary-color: #5c3e94;
+  --secondary-color-selected: #452e6f;
+  --inverse-primary-color: #211832;
+  --tertiary-color: #412b6b;
+  --primary-text-color: rgb(223, 223, 223);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Zalando Sans', sans-serif;
+  background-color: var(--background-color);
+}
